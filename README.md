@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/scarlet_frog_1609), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-31 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-31 |
 
 <!-- datadriven:index:end -->
