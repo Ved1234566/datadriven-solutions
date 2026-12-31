@@ -1,2 +1,17 @@
-# datadriven-solutions
-Scored data engineering practice from datadriven.io
+# scarlet_frog_1609's data engineering practice
+
+Scored work from [DataDriven](https://datadriven.io/u/scarlet_frog_1609), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+
+<!-- datadriven:index:start -->
+
+## Practice
+
+| Problem | Domain | Difficulty | Solved |
+|---|---|---|---|
+| [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-31 |
+
+<!-- datadriven:index:end -->
+
+---
+
+Synced by [DataDriven](https://datadriven.io). Solve a problem there and it lands here.
