@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/scarlet_frog_1609), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2027-01-01 |
 | [Made You Look](./practice/sql/made-you-look) | SQL | Easy | 2027-01-01 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2027-01-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2027-01-01 |
