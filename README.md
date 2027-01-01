@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/scarlet_frog_1609), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2027-01-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2027-01-01 |
 | [Love at First Ad](./practice/sql/love-at-first-ad) | SQL | Medium | 2026-12-31 |
 | [Bragging Rights](./practice/python/bragging-rights) | Python | Easy | 2026-12-31 |
